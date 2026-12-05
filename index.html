@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Odjezdy</title>
+  <meta name="description" content="Odjezdy MHD z nejbližší zastávky">
+  <meta name="theme-color" content="#F3F4F8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101217" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <script type="module" crossorigin src="./assets/index-CKTWBvWm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BPaTCWs3.css">
+</head>
+<body>
+  <!-- Kostra obrazovky; obsah všech částí kreslí main.js (texty podle jazyka). -->
+  <div class="app" id="app">
+    <header class="topbar" id="top"></header>
+    <section class="stophead" id="stophead" aria-live="polite"></section>
+    <div class="controls" id="controls"></div>
+    <main class="content" id="content">
+      <div id="notice" class="notice" hidden></div>
+      <div id="install" class="install" hidden></div>
+      <div id="pins" class="pins" hidden></div>
+      <div id="past"></div>
+      <div id="board"></div>
+      <footer class="footer" id="foot"></footer>
+    </main>
+    <!-- Sledované: připnuté a sledované spoje pohromadě (adresa #/sledovane) -->
+    <section id="rides" class="rides" hidden></section>
+    <!-- Co pojede? (explore.js, adresa #/vylet?…): kreslí se až při prvním otevření -->
+    <section id="explore" class="explore" hidden></section>
+    <!-- Dolní lišta: Odjezdy · Sledované · (později Spojení) · Co pojede · Menu, viz docs/PLAN.md -->
+    <nav class="bnav" id="bnav"></nav>
+    <div id="layer"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <input id="restore-file" type="file" accept=".json,application/json" hidden>
+  </div>
+</body>
+</html>
