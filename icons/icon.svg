@@ -1,0 +1,8 @@
+<svg role="img" aria-label="Etappy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#1B4A75"/>
+<g fill="none" stroke-linecap="round">
+<path d="M71 35C63 22 41 19 28 31C17 42 20 61 34 69C47 76 62 73 71 63" stroke="#FFFFFF" stroke-width="11"/>
+<path d="M16 76C22 60 33 52 50 50C67 48 78 40 84 23" stroke="#1B4A75" stroke-width="18"/>
+<path d="M16 76C22 60 33 52 50 50C67 48 78 40 84 23" stroke="#FFFFFF" stroke-width="11"/>
+</g>
+<circle cx="15" cy="79" r="6.5" fill="#F0674E"/><circle cx="85" cy="19" r="6.5" fill="#F0674E"/>
+<circle cx="50" cy="50" r="9.5" fill="#FFFFFF" stroke="#1B4A75" stroke-width="1.5"/><circle cx="50" cy="50" r="6.5" fill="#F5C518"/></svg>
